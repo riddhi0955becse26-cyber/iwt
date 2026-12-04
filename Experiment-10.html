@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Accessible Chitkara Portal for all users">
+<title>Chitkara - Accessible Student Portal 2026</title>
+<link rel="icon" href="favicon.ico">
+</head>
+<body>
+
+<header role="banner">
+<h1>Chitkara University - Accessible Portal 2026</h1>
+<nav role="navigation" aria-label="Main Navigation Menu">
+<a href="#courses" tabindex="1">Courses</a> | <a href="#form" tabindex="2">Admission Form</a> | <a href="#feedback" tabindex="3">Feedback</a> | <a href="#contact" tabindex="4">Contact</a>
+</nav>
+</header>
+
+<main role="main">
+<section id="courses" aria-labelledby="course-heading">
+<h2 id="course-heading">Courses Section </h2>
+<article>
+<h3>Course List </h3>
+<table border="1" width="100%">
+<tr><th scope="col">Course Image</th><th scope="col">Course Name</th><th scope="col">Duration</th><th scope="col">Fees</th><th scope="col">Action</th></tr>
+<tr>
+<td><img src="competition.html" alt="B.Tech CSE Core Classroom with 50 students and computers" width="80"></td>
+<td>B.Tech CSE Core</td><td>4 Years</td><td>1.2 Lakh</td><td><button aria-label="Apply for B.Tech CSE Core">Apply Now</button></td>
+</tr>
+<tr>
+<td><img src="competition.html" alt="AI Lab with robots and students doing machine learning practical" width="80"></td>
+<td>B.Tech CSE AI</td><td>4 Years</td><td>1.4 Lakh</td><td><button aria-label="Apply for B.Tech CSE AI">Apply Now</button></td>
+</tr>
+<tr>
+<td><img src="competition.html" alt="Cyber Security Lab with secure servers and hacking protection demo" width="80"></td>
+<td>B.Tech CSE Cyber</td><td>4 Years</td><td>1.4 Lakh</td><td><button aria-label="Apply for Cyber Security Course">Apply Now</button></td>
+</tr>
+</table>
+</article>
+</section>
+
+<section id="form" aria-labelledby="form-heading">
+<h2 id="form-heading">Personal Information</h2>
+<form aria-label="Student Registration Form" role="form">
+<table border="1" width="100%">
+<tr>
+<td><label for="fullname">Full Name </label></td>
+<td><input type="text" id="fullname" name="fullname" required minlength="3" maxlength="30" aria-required="true" placeholder="Enter Full Name" style="width:95%;"></td>
+<td><label for="rollno">Roll No </label></td>
+<td><input type="text" id="rollno" name="rollno" required pattern="26CS[0-9]{3}" aria-describedby="roll-help" style="width:95%;"><span id="roll-help" style="font-size:11px;"> Format: 26CS055</span></td>
+</tr>
+<tr>
+<td><label for="email">Email ID </label></td>
+<td><input type="email" id="email" name="email" required aria-required="true" style="width:95%;"></td>
+<td><label for="mobile">Mobile No </label></td>
+<td><input type="tel" id="mobile" name="mobile" required pattern="[0-9]{10}" aria-required="true" style="width:95%;"></td>
+</tr>
+<tr>
+<td><label for="course">Select Course </label></td>
+<td><select id="course" name="course" required aria-required="true" style="width:96%;"><option value="">Select Course</option><option>CSE Core</option><option>CSE AI</option><option>CSE Cyber</option></select></td>
+<td><label for="gender">Gender </label></td>
+<td><input type="radio" id="male" name="gender" required aria-label="Male"><label for="male"> Male</label> <input type="radio" id="female" name="gender" aria-label="Female"><label for="female"> Female</label></td>
+</tr>
+<tr>
+<td><label for="address">Address</label></td>
+<td><input type="text" id="address" name="address" required minlength="10" maxlength="50" aria-required="true" style="width:95%;"></td>
+<td><label for="feedback">Feedback  </label></td>
+<td><input type="text" id="feedback" name="feedback" required minlength="20" maxlength="80" aria-required="true" style="width:95%;"></td>
+</tr>
+<tr>
+<td colspan="4">
+<fieldset>
+<legend>Skills & Facilities </legend>
+<input type="checkbox" id="c" name="skill"><label for="c"> C Programming</label> <input type="checkbox" id="py" name="skill"><label for="py"> Python</label> <input type="checkbox" id="web" name="skill"><label for="web"> Web Tech</label> <input type="checkbox" id="dsa" name="skill"><label for="dsa"> DSA</label> | <input type="checkbox" id="terms" required><label for="terms"> I Accept Terms *</label>
+</fieldset>
+</td>
+</tr>
+<tr>
+<td colspan="4" style="text-align:center;"><button type="submit" aria-label="Submit Registration Form" tabindex="5">Register Now</button> <button type="reset" aria-label="Clear Form" tabindex="6">Clear Form</button> <button type="button" aria-label="Check Application Status" tabindex="7">Check Status</button></td>
+</tr>
+</table>
+</form>
+</section>
+
+<section id="feedback" aria-labelledby="feedback-heading">
+<h2 id="feedback-heading">Feedback Messages </h2>
+<p role="alert" aria-live="assertive" style="background:lightgreen; border:1px solid green; margin:2px; padding:3px;"><strong>Success:</strong> Form Submitted - Roll No 2610990955 Registered Successfully - Screen Reader Friendly</p>
+<p role="alert" aria-live="polite" style="background:lightpink; border:1px solid red; margin:2px; padding:3px;"><strong>Error:</strong> Invalid Email - Please Enter Valid Email Like abc@gmail.com</p>
+<p role="status" aria-live="polite" style="background:lightblue; border:1px solid blue; margin:2px; padding:3px;"><strong>Info:</strong> Last Date 15 oct 2026 - Keyboard Navigation: Press Tab Key To Navigate</p>
+</section>
+</main>
+
+<footer role="contentinfo" id="contact">
+<p> | Created By Riddhi Rastogi - 2610990955 - Chitkara University  | cse@chitkara.edu.in</p>
+</footer>
+
+</body>
+</html>
