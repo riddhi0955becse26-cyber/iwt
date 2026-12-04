@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Registration With Validation - Final</title>
+</head>
+<body style="margin:0; padding:0;">
+
+<h2 style="background-color:black; color:white; text-align:center; margin:0; padding:8px;">
+Chitkara University - Registration Form
+</h2>
+
+<p style="background-color:orange; color:white; text-align:center; margin:0; padding:4px; font-size:13px;">
+ Required Fields | Last Date: 15oct 2026
+</p>
+
+<form>
+
+<table border="1" width="100%" style="border-collapse:collapse;">
+
+<tr style="background-color:lightgrey;">
+<td colspan="4"><b>Personal Details </b></td>
+</tr>
+
+<tr>
+<td>Full Name </td>
+<td><input type="text" placeholder="3-30 Characters only" required minlength="3" maxlength="30" pattern="[A-Za-z ]+" style="width:95%;"></td>
+<td>Roll No </td>
+<td><input type="text" placeholder="e.g. 26CS055" required pattern="26CS[0-9]{3}" maxlength="7" style="width:95%;"></td>
+</tr>
+
+<tr>
+<td>Email ID </td>
+<td><input type="email" placeholder="Valid Email e.g. abc@gmail.com" required style="width:95%;"></td>
+<td>Alt Email</td>
+<td><input type="email" placeholder="Optional Email" style="width:95%;"></td>
+</tr>
+
+<tr>
+<td>Password </td>
+<td><input type="password" placeholder="6-12 Characters" required minlength="6" maxlength="12" style="width:95%;"></td>
+<td>Confirm Password </td>
+<td><input type="password" placeholder="Same as Password" required minlength="6" maxlength="12" style="width:95%;"></td>
+</tr>
+
+<tr>
+<td>Age </td>
+<td><input type="number" placeholder="17-25 Only" min="17" max="25" required style="width:95%;"></td>
+<td>Mobile </td>
+<td><input type="text" placeholder="10 Digits Only" required pattern="[0-9]{10}" maxlength="10" style="width:95%;"></td>
+</tr>
+
+<tr>
+<td>DOB </td>
+<td><input type="date" required style="width:95%;"></td>
+<td>Gender </td>
+<td><input type="radio" name="gender" required> Male <input type="radio" name="gender"> Female <input type="radio" name="gender"> Other</td>
+</tr>
+
+<tr>
+<td>Blood Group </td>
+<td>
+<select required style="width:96%;"><option value="">Select</option><option>A+</option><option>A-</option><option>B+</option><option>B-</option><option>O+</option><option>O-</option><option>AB+</option><option>AB-</option></select>
+</td>
+<td>Category </td>
+<td>
+<select required style="width:96%;"><option value="">Select</option><option>General</option><option>OBC</option><option>SC</option><option>ST</option><option>EWS</option></select>
+</td>
+</tr>
+
+<tr>
+<td>Parent Mobile </td>
+<td><input type="text" placeholder="10 Digits" required pattern="[0-9]{10}" maxlength="10" style="width:95%;"></td>
+<td>Emergency Contact</td>
+<td><input type="text" placeholder="10 Digits" pattern="[0-9]{10}" maxlength="10" style="width:95%;"></td>
+</tr>
+
+<tr style="background-color:lightgrey;">
+<td colspan="4"><b>Academic & Address Details With Validation</b></td>
+</tr>
+
+<tr>
+<td>Course </td>
+<td>
+<select required style="width:96%;"><option value="">Select Course</option><option>B.Tech CSE Core</option><option>B.Tech CSE AI</option><option>B.Tech CSE Cyber</option><option>B.Tech CSE Data Science</option></select>
+</td>
+<td>Year </td>
+<td><input type="number" placeholder="2026-2030" min="2026" max="2030" required style="width:95%;"></td>
+</tr>
+
+<tr>
+<td>CGPA </td>
+<td><input type="number" placeholder="0-10 CGPA" min="0" max="10" step="0.1" required style="width:95%;"></td>
+<td>12th % </td>
+<td><input type="number" placeholder="0-100%" min="0" max="100" required style="width:95%;"></td>
+</tr>
+
+<tr>
+<td>City </td>
+<td><input type="text" placeholder=" 3-20 chars" required minlength="3" maxlength="20" pattern="[A-Za-z ]+" style="width:95%;"></td>
+<td>State </td>
+<td><select required style="width:96%;"><option value="">Select State</option><option>Uttar Pradesh</option><option>Punjab</option><option>Delhi</option><option>Haryana</option><option>Other</option></select></td>
+</tr>
+
+<tr>
+<td>Pincode </td>
+<td><input type="text" placeholder="6 Digits Only" required pattern="[0-9]{6}" maxlength="6" style="width:95%;"></td>
+<td>Aadhaar No </td>
+<td><input type="text" placeholder="12 Digits Only" required pattern="[0-9]{12}" maxlength="12" style="width:95%;"></td>
+</tr>
+
+<tr>
+<td>Permanent Address </td>
+<td><input type="text" placeholder="10-50 chars only" required minlength="10" maxlength="50" style="width:95%;"></td>
+<td>Why Join Chitkara? </td>
+<td><input type="text" placeholder="20-80 chars only" required minlength="20" maxlength="80" style="width:95%;"></td>
+</tr>
+
+<tr>
+<td>Skills *</td>
+<td colspan="3">
+<input type="checkbox" required> C <input type="checkbox"> Python <input type="checkbox"> Web Tech <input type="checkbox"> DSA <input type="checkbox"> AI ML <input type="checkbox"> Cyber Security <input type="checkbox"> 
+ Languages: <input type="checkbox"> Hindi <input type="checkbox"> English <input type="checkbox"> Punjabi
+</td>
+</tr>
+
+<tr>
+<td>Facilities </td>
+<td><input type="radio" name="hostel" required> Hostel Yes <input type="radio" name="hostel"> Day Scholar</td>
+<td>Documents </td>
+<td><input type="checkbox" required> 10th <input type="checkbox"> 12th <input type="checkbox"> Aadhaar <input type="checkbox"> I Accept Terms <input type="file" required></td>
+</tr>
+
+<tr>
+<td colspan="4" style="text-align:center; padding:6px; background-color:lightyellow;">
+<input type="submit" value="Register"> <input type="reset" value="Clear"> <input type="button" value="Check Status">
+</td>
+</tr>
+
+</table>
+
+<p style="text-align:center; background-color:black; color:white; margin:0; padding:6px; font-size:12px;">
+Created By Riddhi Rastogi - B.Tech CSE Core - Roll No 2610990955 | Chitkara University 
+
+</form>
+
+</body>
+</html>
