@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEWSGRID - Real News</title>
+<style>
+*{margin:0; padding:0; box-sizing:border-box}
+body{font-family:Arial, sans-serif; background:#eee;}
+
+.page{
+  width:95%;
+  max-width:1100px;
+  height:88vh; 
+  margin:2vh auto;
+  background:#fff;
+  border:2px solid #000;
+  display:flex; flex-direction:column;
+}
+header{
+  height:6vh; 
+  background:#000; color:#fff;
+  display:flex; justify-content:space-between; align-items:center;
+  padding:0 2%;
+}
+header h1{font-size: clamp(1rem, 2.5vw, 1.3rem);} 
+nav{
+  height:4vh; background:#222; color:#ccc;
+  display:flex; gap:1.2rem; align-items:center;
+  padding:0 2%; font-size:0.75rem;
+}
+.hero{
+  height:24vh;
+  background:#e5e5e5;
+  display:grid; place-items:center;
+  text-align:center; padding:1rem;
+  border-bottom:1px solid #000;
+}
+.hero h2{font-size: clamp(0.9rem, 2vw, 1.3rem);}
+.hero p{font-size:0.75rem; color:#555; margin-top:0.3rem;}
+
+.grid{
+  flex:1;
+  display:grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap:1px; background:#000;
+}
+.card{background:#fff; padding:0.7rem;} 
+.card .tag{font-size:0.6rem; color:#c00; font-weight:bold;}
+.card h4{font-size:0.8rem; margin:0.2rem 0; line-height:1.2em;} 
+.card p{font-size:0.7rem; color:#444;}
+
+footer{height:3vh; background:#000; color:#aaa; font-size:0.6rem; display:grid; place-items:center;}
+@media (max-width:900px){
+  .grid{grid-template-columns: repeat(2, 1fr);}
+}
+@media (max-width:600px){
+  .page{height:auto; min-height:88vh;}
+  .grid{grid-template-columns:1fr;}
+  .hero{height:18vh;}
+}
+</style>
+</head>
+<body>
+<div class="page">
+  <header><h1>NEWSGRID</h1><span style="font-size:0.7rem">24 Nov 2026 | Delhi 28°C</span></header>
+  <nav><span>World</span><span>Politics</span><span>Tech</span><span>Sports</span><span>Business</span><span>Delhi</span></nav>
+  
+  <div class="hero">
+    <div>
+      <h2>India Clinches T20 Series Against Australia in Last-Over Thriller at Wankhede</h2>
+      <p>Surya's 78* seals 2-1 victory | Full scoreboard inside</p>
+    </div>
+  </div>
+
+  <div class="grid">
+    <div class="card"><div class="tag">WORLD</div><h4>Israel-Hamas Ceasefire Talks Resume in Doha After 3 Weeks</h4><p>UN pushes for humanitarian aid corridor.</p></div>
+    <div class="card"><div class="tag">TECH</div><h4>Apple Unveils Vision Pro 2 With 8K Display & 5 Hour Battery</h4><p>Priced at $2999, launch in December.</p></div>
+    <div class="card"><div class="tag">SPORTS</div><h4>Neeraj Chopra Wins Gold Again at Asian Games With 88.88m Throw</h4><p>Second consecutive Asian title.</p></div>
+    <div class="card"><div class="tag">BUSINESS</div><h4>Sensex Crosses 85,000 For First Time, Nifty Hits 26,000</h4><p>IT stocks lead the rally today.</p></div>
+    <div class="card"><div class="tag">POLITICS</div><h4>New Parliament Session From Dec 2, 3 Key Bills Expected</h4><p>Winter session to run for 20 days.</p></div>
+    <div class="card"><div class="tag">DELHI</div><h4>Delhi AQI Improves to 180 After Rain, Still in Poor Category</h4><p>GRAP Stage 2 curbs continue in NCR.</p></div>
+  </div>
+</div>
+</body>
+</html>
