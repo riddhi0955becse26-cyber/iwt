@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chitkara University - Rangrez Fest</title>
+<style>
+  *{box-sizing:border-box}
+  body{font-family:Arial;margin:0;background:#fef2f2;text-align:center}
+  header{background:#b91c1c;color:white;padding:12px;display:flex;justify-content:space-between;align-items:center}
+  header a{color:white;text-decoration:none;margin-left:10px;font-size:14px}
+  h1{color:#7f1d1d;margin:12px 0 2px}
+  .badge{background:#facc15;color:#450a0a;padding:5px 14px;border-radius:20px;font-size:12px;font-weight:bold}
+  button{background:#b91c1c;color:white;border:none;padding:10px 24px;border-radius:20px;cursor:pointer;margin-top:8px}
+  .box{display:flex;justify-content:center;gap:12px;margin-top:14px;flex-wrap:wrap;padding:0 10px}
+  .card{background:white;width:170px;padding:12px;border-radius:15px;box-shadow:0 4px 10px #ddd}
+  .icon{font-size:30px;width:55px;height:55px;border-radius:50%;margin:auto;display:flex;align-items:center;justify-content:center}
+  .c1{background:#fee2e2}.c2{background:#dcfce7}.c3{background:#e0e7ff}
+  .timer{display:flex;justify-content:center;gap:10px;margin-top:14px}
+  .timer div{background:#7f1d1d;color:white;padding:8px 14px;border-radius:10px;font-size:13px}
+  footer{background:#7f1d1d;color:white;padding:10px;font-size:12px;margin-top:14px}
+  @media(max-width:600px){
+    header{flex-direction:column;gap:5px}
+    .card{width:45%}
+    h1{font-size:20px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <b>🎉 Chitkara University</b>
+  <div><a href="#home">Home</a><a href="#events">Events</a><a href="#register">Register</a></div>
+</header>
+
+<div id="home">
+  <h1>Rangrez Fest 2026</h1>
+  <span class="badge">📅 20 Dec | 10 AM | Chitkara University, Punjab</span>
+  <p style="color:#b91c1c">Dance, Music, Games & Unlimited Fun ✨</p>
+  <button>Register Now 🚀</button>
+</div>
+
+<div class="timer">
+  <div>05<br>Days</div><div>10<br>Hours</div><div>30<br>Mins</div><div>20<br>Secs</div>
+</div>
+
+<div class="box" id="events">
+  <div class="card"><div class="icon c1">🎤</div><h4>Singing</h4><p style="font-size:12px;color:#64748b">Solo & Group</p></div>
+  <div class="card"><div class="icon c2">💃</div><h4>Dance</h4><p style="font-size:12px;color:#64748b">Classical & Western</p></div>
+  <div class="card"><div class="icon c3">🎨</div><h4>Art Show</h4><p style="font-size:12px;color:#64748b">Painting & Craft</p></div>
+</div>
+
+<footer id="register">Chitkara University, Rajpura | Email: info@chitkara.edu.in | Entry Free</footer>
+
+</body>
+</html>
