@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chitkara University - Home | Updated 2026</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: Arial, sans-serif; 
+            line-height: 1.4; 
+            background-color: #d9d9d9; 
+            color: #222;
+            max-width: 750px;
+            margin: 10px auto;
+            box-shadow: 0 0 15px rgba(0,0,0,0.2);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        .skip-link { position: absolute; left: -9999px; background: #FFCC00; color: #000; padding: 8px; z-index: 100; }
+        .skip-link:focus { left: 10px; top: 10px; }
+        a:focus, button:focus, input:focus, textarea:focus { outline: 2px solid #FFCC00; outline-offset: 1px; }
+
+        header { background-color: #C1272D; color: white; padding: 8px 15px; display: flex; justify-content: space-between; align-items: center; }
+        header h1 { font-size: 19px; }
+        nav ul { list-style: none; display: flex; gap: 8px; }
+        nav ul li a { color: white; text-decoration: none; font-weight: bold; font-size: 12px; padding: 4px 6px; }
+        nav ul li a:hover { background-color: #8B0000; border-radius: 4px; }
+
+        .notice { background: #FFCC00; color: #000; text-align: center; padding: 5px; font-size: 11px; font-weight: bold; }
+
+        .hero { background-color: #1A1A2E; color: white; text-align: center; padding: 14px 10px; }
+        .hero h2 { font-size: 20px; margin-bottom: 3px; }
+        .hero p { font-size: 12px; }
+        .hero button { background-color: #FFCC00; border: none; padding: 6px 14px; font-size: 12px; cursor: pointer; margin-top: 6px; border-radius: 4px; font-weight: bold; }
+        .courses { display: flex; justify-content: center; gap: 8px; padding: 8px; flex-wrap: wrap; }
+        .card { background: white; width: 220px; padding: 8px; border-radius: 6px; box-shadow: 0 0 6px rgba(0,0,0,0.1); text-align: center; }
+        .card h3 { color: #C1272D; margin-bottom: 3px; font-size: 14px; }
+        .card p { font-size: 11px; }
+        .about { text-align: center; padding: 6px 12px; background: white; }
+        .about h2 { font-size: 15px; }
+        .about p { font-size: 11px; }
+        .contact { background: white; max-width: 360px; margin: 8px auto; padding: 8px; border-radius: 6px; }
+        .contact h2 { font-size: 14px; text-align: center; }
+        .contact label { font-size: 11px; font-weight: bold; }
+        .contact input, .contact textarea { width: 100%; padding: 5px; margin: 3px 0 6px 0; border: 1px solid #666; border-radius: 3px; font-size: 11px; }
+        .contact input[type="submit"] { background-color: #C1272D; color: white; border: none; cursor: pointer; padding: 6px; }
+        footer { background-color: #C1272D; color: white; text-align: center; padding: 6px; margin-top: 6px; font-size: 11px; }
+
+        @media (max-width: 768px) {
+            body { margin: 0; border-radius: 0; max-width: 100%; }
+            header { flex-direction: column; gap: 6px; text-align: center; }
+            nav ul { flex-wrap: wrap; justify-content: center; }
+            .courses { flex-direction: column; align-items: center; }
+            .card { width: 90%; }
+            .hero h2 { font-size: 18px; }
+        }
+    </style>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header>
+        <h1>Chitkara University</h1>
+        <nav aria-label="Main Navigation">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="notice" role="alert">📢 NOTICE: Admissions Open 2026-27 | Last Date: 30 June 2026 | New Course B.Des Added</div>
+
+    <main id="main">
+        <section id="home" class="hero">
+            <h2>Welcome to Chitkara University</h2>
+            <p>Explore Your Potential. Admissions Open 2026-27 | Rajpura, Punjab</p>
+            <button aria-label="Apply now for admission">Apply Now</button>
+        </section>
+
+        <section id="courses">
+            <h2 style="text-align:center; margin-top:8px; font-size:15px;">Our Courses - Updated</h2>
+            <div class="courses">
+                <div class="card"><h3>B.E. CSE</h3><p>Computer Science with AI and Data Science. Updated Syllabus 2026.</p></div>
+                <div class="card"><h3>BCA</h3><p>Bachelor of Computer Applications with practical labs.</p></div>
+                <div class="card"><h3>BBA / MBA</h3><p>Business Administration with Finance and Marketing.</p></div>
+                <div class="card"><h3>B.Des - NEW</h3><p>Design with UI/UX and Fashion Design. Newly Added Course.</p></div>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <h2>About Us</h2>
+            <p>Chitkara University, Punjab is one of the leading universities in North India. NAAC A+ Accredited. (Content Updated)</p>
+        </section>
+
+        <section id="contact" class="contact">
+            <h2>Contact Us</h2>
+            <form>
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name" required aria-required="true">
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required aria-required="true">
+                <label for="msg">Message:</label>
+                <textarea id="msg" name="msg" rows="2" placeholder="Your message"></textarea>
+                <input type="submit" value="Send Message">
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Chitkara University, Punjab. All Rights Reserved. | Last Updated: Dec 2026</p>
+        <p><a href="#home" style="color:white;">Back to Top</a> | <a href="mailto:info@chitkara.edu.in" style="color:white;">info@chitkara.edu.in</a></p>
+    </footer>
+</body>
+</html>
